@@ -1,0 +1,138 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f7f5ef">
+    <meta name="description" content="Conheça o PetHouse: loja online para pets, serviços de banho e tosa com agendamento e ferramentas para organizar a operação.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="PetHouse — um site para a rotina pet">
+    <meta property="og:description" content="Loja, banho e tosa com agendamento e ferramentas de gestão em um só sistema.">
+    <meta property="og:image" content="assets/hero-pets.png">
+    <link rel="icon" type="image/svg+xml" href="assets/paw.svg">
+    <link rel="stylesheet" href="styles.css">
+    <title>PetHouse — um site para a rotina pet</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#inicio" aria-label="PetHouse — início">
+          <span class="brand-mark"><img src="assets/paw.svg" alt=""></span>
+          <span class="brand-wordmark">PetHouse<span>LOJA · CUIDADO · GESTÃO</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+          <span></span><span></span>
+        </button>
+        <nav class="main-nav" id="menu-principal" aria-label="Navegação principal">
+          <a href="#sobre">Sobre</a>
+          <a href="#recursos">O que oferece</a>
+          <a href="#demonstracao">Demonstração</a>
+        </nav>
+        <a class="header-cta" href="http://localhost:5173" target="_blank" rel="noreferrer">Acessar loja <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero section-wrap" id="inicio" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i> Apresentação do projeto</span>
+          <h1 id="hero-title">PetHouse:<br><em>cuidado para a rotina pet.</em></h1>
+          <p>Loja online, banho e tosa com agendamento e ferramentas para organizar pedidos, pets e a operação da equipe.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#recursos">Conheça o site <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="http://localhost:5173" target="_blank" rel="noreferrer">Abrir demonstração local <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-circle"></div>
+          <img src="assets/hero-pets.png" alt="Ilustração de um gato e um cachorro" fetchpriority="high">
+          <span class="hero-label"><b aria-hidden="true">✦</b><span><strong>Loja · cuidado · gestão</strong><small>Um sistema PetHouse</small></span></span>
+        </div>
+      </section>
+
+      <div class="demo-note" role="note">
+        <span aria-hidden="true">i</span>
+        <p><strong>Ambiente demonstrativo.</strong> Pagamentos, reembolsos e mensagens automáticas não são reais.</p>
+      </div>
+
+      <section class="about section-wrap section-space" id="sobre" aria-labelledby="about-title">
+        <div class="section-heading">
+          <span class="eyebrow">Sobre o site</span>
+          <h2 id="about-title">O que é o PetHouse?</h2>
+        </div>
+        <p class="about-copy">PetHouse é um sistema para reunir compras e cuidados com os pets em um só lugar. Tutores podem explorar produtos, acompanhar pedidos, cadastrar seus pets e consultar agendamentos. A equipe conta com ferramentas para organizar produtos, estoque, agenda e pedidos.</p>
+      </section>
+
+      <section class="features section-space" id="recursos" aria-labelledby="features-title">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <span class="eyebrow">O que o site oferece</span>
+            <h2 id="features-title">Três áreas principais.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card">
+              <span class="feature-icon icon-sand" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.4" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4.5 4.5M8.2 10.8h5.2M10.8 8.2v5.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Loja de produtos</h3>
+              <p>Catálogo com busca, filtros, favoritos, carrinho e consulta de pedidos.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon icon-sage" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><rect x="3.5" y="5" width="17" height="16" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M7.5 3v4M16.5 3v4M3.5 9.5h17M8 13h3M14 13h2M8 16.5h3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Banho e tosa</h3>
+              <p>Cadastro de pets e agendamento online de banho, tosa higiênica e banho e tosa.</p>
+            </article>
+            <article class="feature-card">
+              <span class="feature-icon icon-peach" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 20V9.5L12 4l8 5.5V20h-5.5v-6h-5v6H4Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8 10h.1M12 10h.1M16 10h.1" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+              </span>
+              <h3>Gestão da loja</h3>
+              <p>Ferramentas para organizar produtos, estoque, pedidos, agenda e equipe.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-section section-space" id="demonstracao" aria-labelledby="demo-title">
+        <div class="section-wrap">
+          <div class="section-heading">
+            <span class="eyebrow">Demonstração</span>
+            <h2 id="demo-title">Veja a loja PetHouse.</h2>
+            <p>Capturas reais do catálogo e dos filtros, em ambiente local.</p>
+          </div>
+          <div class="screen-grid">
+            <figure class="screen-card">
+              <div class="screen-toolbar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>Catálogo de produtos</span><small>DESKTOP</small></div>
+              <img src="assets/catalog-desktop.png" alt="Captura real do catálogo PetHouse em desktop, com navegação e filtros" loading="lazy">
+              <figcaption>Busca, categorias e filtros de produtos.</figcaption>
+            </figure>
+            <figure class="screen-card screen-mobile">
+              <div class="screen-toolbar"><span class="window-dots" aria-hidden="true">● ● ●</span><span>Filtros do catálogo</span><small>CELULAR</small></div>
+              <img src="assets/catalog-mobile.png" alt="Recorte real dos filtros do catálogo em uma tela de celular" loading="lazy">
+              <figcaption>Filtros adaptados a telas compactas.</figcaption>
+            </figure>
+          </div>
+          <p class="screen-note">As capturas foram recortadas de testes; produtos e estoques podem ser dados temporários.</p>
+          <a class="button button-primary demo-button" href="http://localhost:5173" target="_blank" rel="noreferrer">Acessar a demonstração local <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner section-wrap">
+        <a class="brand brand-footer" href="#inicio">
+          <span class="brand-mark"><img src="assets/paw.svg" alt=""></span>
+          <span class="brand-wordmark">PetHouse<span>LOJA · CUIDADO · GESTÃO</span></span>
+        </a>
+        <p>Uma apresentação do sistema PetHouse.</p>
+        <span class="footer-note">Ambiente demonstrativo · pagamentos e mensagens não são reais.</span>
+        <small>© <span id="current-year">2026</span> PetHouse</small>
+      </div>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
